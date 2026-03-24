@@ -1,0 +1,6 @@
+deptCode,deptName,deptType,bedCount,staffCount,annualOutpatientVisits,annualDischargedPatients,averageLengthOfStay,bedUtilizationRate,director,headNurse,establishedYear
+D001,急诊科,临床,80,45,156000,8200,5.2,96.5%,张明,李华,2005
+D002,重症医学科(ICU),临床,40,38,3200,1100,12.8,88.3%,王强,赵敏,2008
+D003,心内科,临床,65,42,78000,4500,7.5,91.2%,刘伟,孙芳,2003
+D004,骨科,临床,55,35,52000,3800,8.2,85.6%,陈刚,周莉,2006
+D005,儿科,临床,45,30,98000,5200,5.8,78.3%,吴静,郑红,2001
